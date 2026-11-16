@@ -23,7 +23,7 @@ class InternalDocumentWrapper
      * @param \DOMNode|null $item
      * @return DomNodeInterface
      */
-    public static function toDomNodeInterface(\DOMNode $item = null)
+    public static function toDomNodeInterface(?\DOMNode $item = null)
     {
         if (!$item) {
             return new NullDomNode();

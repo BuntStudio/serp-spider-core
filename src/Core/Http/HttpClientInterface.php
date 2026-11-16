@@ -21,7 +21,7 @@ interface HttpClientInterface
      */
     public function sendRequest(
         RequestInterface $request,
-        ProxyInterface $proxy = null,
-        CookieJarInterface $cookieJar = null
+        ?ProxyInterface $proxy = null,
+        ?CookieJarInterface $cookieJar = null
     );
 }

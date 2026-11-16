@@ -87,6 +87,7 @@ class CompositeResultSet implements ResultSetInterface
         return false;
     }
 
+    #[\ReturnTypeWillChange]
     public function count()
     {
         $count = 0;
@@ -97,6 +98,7 @@ class CompositeResultSet implements ResultSetInterface
         return $count;
     }
 
+    #[\ReturnTypeWillChange]
     public function getIterator()
     {
         return new \ArrayIterator($this->getItems());
@@ -104,21 +106,25 @@ class CompositeResultSet implements ResultSetInterface
 
 
 
+    #[\ReturnTypeWillChange]
     public function offsetExists($offset)
     {
         return key_exists($offset, $this->getItems());
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetGet($offset)
     {
         return $this->getItems()[$offset];
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetSet($offset, $value)
     {
         throw new \Exception('Cannot set items in resultset, please use addResultSet()');
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetUnset($offset)
     {
         throw new \Exception('Deleting item is forbidden');

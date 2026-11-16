@@ -68,31 +68,37 @@ class ResultSet implements ResultSetInterface
         return false;
     }
 
+    #[\ReturnTypeWillChange]
     public function count()
     {
         return count($this->items);
     }
 
+    #[\ReturnTypeWillChange]
     public function getIterator()
     {
         return new \ArrayIterator($this->items);
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetExists($offset)
     {
         return key_exists($offset, $this->items);
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetGet($offset)
     {
         return $this->items[$offset];
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetSet($offset, $value)
     {
         throw new \Exception('Cannot set items in resultset, please use addItem()');
     }
 
+    #[\ReturnTypeWillChange]
     public function offsetUnset($offset)
     {
         throw new \Exception('Deleting item is forbidden');

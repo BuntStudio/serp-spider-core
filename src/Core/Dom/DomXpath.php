@@ -29,7 +29,8 @@ class DomXpath extends BaseDomXpath
     /**
      * @inheritdoc
      */
-    public function query($expr, BaseDomNode $context = null, $registerNodeNS = null)
+    #[\ReturnTypeWillChange]
+    public function query($expr, ?BaseDomNode $context = null, $registerNodeNS = null)
     {
 
         // NullDomNode is an addition to SERPS and must be handled differently

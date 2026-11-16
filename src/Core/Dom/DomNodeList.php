@@ -114,6 +114,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function count()
     {
         return $this->nodeList->length;
@@ -122,6 +123,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function current()
     {
         return $this->nodeList->item($this->itCur);
@@ -130,6 +132,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function next()
     {
         $this->itCur++;
@@ -138,6 +141,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function key()
     {
         return $this->itCur;
@@ -146,6 +150,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function valid()
     {
         return $this->itCur < $this->count();
@@ -154,6 +159,7 @@ class DomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function rewind()
     {
         $this->itCur = 0;

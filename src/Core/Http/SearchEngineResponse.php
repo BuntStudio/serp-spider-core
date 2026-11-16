@@ -39,7 +39,7 @@ class SearchEngineResponse
         $pageEvaluated,
         UrlArchive $initialUrl,
         UrlArchive $effectiveUrl,
-        ProxyInterface $proxy = null
+        ?ProxyInterface $proxy = null
     ) {
         foreach ($httpResponseHeaders as $k => $v) {
             $this->headerNames[strtoupper($k)] = $k;

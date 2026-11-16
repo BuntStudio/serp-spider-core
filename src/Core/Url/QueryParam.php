@@ -107,7 +107,7 @@ class QueryParam
     {
         $data = [];
         foreach ($dataArray as $k => $v) {
-            $key = "${currentKey}[${k}]";
+            $key = "{$currentKey}[{$k}]";
             if (is_array($v)) {
                 $str = $this->arrayToStringRecursive($key, $v);
             } else {

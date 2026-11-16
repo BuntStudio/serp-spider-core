@@ -24,6 +24,7 @@ class StackingHttpClient implements \Countable, HttpClientInterface
         $this->requestStack = [];
     }
 
+    #[\ReturnTypeWillChange]
     public function count()
     {
         return count($this->requestStack);
@@ -39,8 +40,8 @@ class StackingHttpClient implements \Countable, HttpClientInterface
 
     public function sendRequest(
         RequestInterface $request,
-        ProxyInterface $proxy = null,
-        CookieJarInterface $cookieJar = null
+        ?ProxyInterface $proxy = null,
+        ?CookieJarInterface $cookieJar = null
     ) {
 
         $requestData = new \stdClass();

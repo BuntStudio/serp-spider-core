@@ -16,7 +16,7 @@ class InvalidResponseException extends RequestErrorException
         SearchEngineResponse $response,
         $message = '',
         $code = 0,
-        Exception $previous = null
+        ?Exception $previous = null
     ) {
     
         $this->searchEngineResponse = $response;

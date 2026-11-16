@@ -42,8 +42,8 @@ class Browser extends AbstractBrowser
         HttpClientInterface $httpClient,
         $userAgent = null,
         $acceptLanguage = null,
-        CookieJarInterface $cookieJar = null,
-        ProxyInterface $proxy = null
+        ?CookieJarInterface $cookieJar = null,
+        ?ProxyInterface $proxy = null
     ) {
 
         $this->httpClient = $httpClient;
@@ -96,7 +96,7 @@ class Browser extends AbstractBrowser
     /**
      * @param null|CookieJarInterface $cookieJar
      */
-    public function setCookieJar(CookieJarInterface $cookieJar = null)
+    public function setCookieJar(?CookieJarInterface $cookieJar = null)
     {
         $this->cookieJar = $cookieJar;
     }
@@ -104,7 +104,7 @@ class Browser extends AbstractBrowser
     /**
      * @param null|ProxyInterface $proxy
      */
-    public function setProxy(ProxyInterface $proxy = null)
+    public function setProxy(?ProxyInterface $proxy = null)
     {
         $this->proxy = $proxy;
     }

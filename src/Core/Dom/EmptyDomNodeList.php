@@ -61,6 +61,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function count()
     {
         return 0;
@@ -69,6 +70,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function current()
     {
         return null;
@@ -77,6 +79,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function next()
     {
         // nothing
@@ -85,6 +88,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function key()
     {
         return null;
@@ -93,6 +97,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function valid()
     {
         return false;
@@ -101,6 +106,7 @@ class EmptyDomNodeList implements DomNodeListInterface
     /**
      * @inheritdoc
      */
+    #[\ReturnTypeWillChange]
     public function rewind()
     {
         // nothing

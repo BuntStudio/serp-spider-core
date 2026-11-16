@@ -22,7 +22,7 @@ class UnknownCaptchaTypeException extends CaptchaNotSolvableException
         CaptchaSolverInterface $captchaSolver,
         $additionalMessage = null,
         $code = 0,
-        Exception $previous = null
+        ?Exception $previous = null
     ) {
     
         $this->captchaType = $captchaType;

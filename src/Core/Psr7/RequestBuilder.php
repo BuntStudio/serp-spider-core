@@ -56,7 +56,7 @@ class RequestBuilder
         );
     }
 
-    protected static function requestFromGuzzlePsr7($url = null, $method = null, array $headers = null, $body = null)
+    protected static function requestFromGuzzlePsr7($url = null, $method = null, ?array $headers = null, $body = null)
     {
         return new GuzzlePsr7Request(
             $method ? $method : 'GET',

@@ -145,7 +145,7 @@ class WebPage extends DocumentWrapper
         array $formData = [],
         $strict = true,
         $submit = true,
-        RequestInterface $request = null
+        ?RequestInterface $request = null
     ) {
 
 
