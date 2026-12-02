@@ -69,6 +69,14 @@ class DomElement extends \DOMElement implements DomNodeInterface
     /**
      * @inheritdoc
      */
+    public function getAttribute($qualifiedName): string
+    {
+        return parent::getAttribute($qualifiedName);
+    }
+
+    /**
+     * @inheritdoc
+     */
     public function getTagName()
     {
         return $this->tagName;
